@@ -421,7 +421,7 @@ To allow other plugin to alter the HTML this plugin executes tapable hooks.
 
 The [lib/hooks.js](https://github.com/rstackjs/html-rspack-plugin/blob/master/lib/hooks.js) contains all information about which values are passed.
 
-[![Concept flow uml](https://raw.githubusercontent.com/rstackjs/html-rspack-plugin/master/flow.png)](https://github.com/rstackjs/html-rspack-plugin/blob/master/flow.puml)
+[![Concept flow uml](https://raw.githubusercontent.com/jantimon/html-webpack-plugin/main/flow.png)](https://github.com/jantimon/html-webpack-plugin/blob/main/flow.puml)
 
 #### `beforeAssetTagGeneration` hook
 
